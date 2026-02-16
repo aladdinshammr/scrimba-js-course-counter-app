@@ -1,0 +1,43 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: monospace, sans-serif;
+  background-image: url("./station.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+.container {
+  margin-top: 32px;
+}
+
+#counter-el {
+  margin: 32px 0;
+  font-size: 64px;
+}
+
+.btn {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 16px;
+  width: 200px;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+}
+#increment-btn {
+  background-color: darkred;
+}
+
+#save-btn {
+  background-color: darkgreen;
+}
+#save-el {
+  margin-top: 18px;
+  font-size: 16px;
+  font-weight: bold;
+}
